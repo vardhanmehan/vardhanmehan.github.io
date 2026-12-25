@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vardhan Mehan</title>
+<meta name="claude:search" content="One-page personal website and online resume of Vardhan Mehan, a software engineer in New York, in a dark futuristic style with a glowing horizon behind very large type. Work and education run left to right as a glowing neural network timeline: choose a dated node to read about that degree, internship or job. Personal projects are grouped by field: finance, agents, both, and health.">
+<meta name="description" content="Vardhan Mehan is a software engineer in New York working on AI agents, backend platforms and quantitative finance.">
+<meta property="og:title" content="Vardhan Mehan, software engineer">
+<meta property="og:description" content="AI agents, backend platforms and quantitative finance.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232b3bff'/%3E%3Cpath d='M6 9q10 24 20 0' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#08080f;--ink:#f3f4fa;--soft:#a7a9bd;--rule:#26283a;--blue:#98a3ff;--pill:#1b1c2b;--coral:#ff6a4d}
+*,*::before,*::after{box-sizing:border-box}*{min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:17px/1.5 Geist,"Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,dl,dd{margin:0}ul{list-style:none;padding:0}
+h1,h2,h3{font-weight:500;line-height:1;letter-spacing:-.045em;text-wrap:balance}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+header,main{width:100%;max-width:1400px;margin-inline:auto;padding-inline:max(16px,3.4vw)}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding-block:14px;pointer-events:none}
+header>*{pointer-events:auto}
+header{max-width:none;padding-inline:max(16px,3.4vw,calc(50vw - 700px + 3.4vw))}
+.at-home .name{visibility:hidden}
+body:not(.at-home) header{background:var(--bg)}
+.name{font-weight:600;letter-spacing:-.02em;display:inline-flex;align-items:center;min-height:44px}
+nav{display:flex;padding:4px;border-radius:26px;background:var(--pill)}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;font-size:16px;font-weight:500;white-space:nowrap}
+nav a:hover{color:var(--blue)}
+nav a[aria-current]{background:var(--ink);color:var(--bg);transition:background .25s,color .25s}
+main{flex:1}
+.view{padding-block:clamp(56px,8vw,112px)}
+h2{font-size:clamp(42px,5.6vw,80px);margin-left:-.04em}
+
+/* Home: type on a lit horizon */
+.home,.work{margin-inline:calc(50% - 50vw);padding-inline:max(16px,3.4vw,calc(50vw - 700px + 3.4vw))}
+.home{position:relative;overflow:clip;display:flex;flex-direction:column;min-height:calc(100vh - 72px);min-height:calc(100dvh - 72px);margin-top:-72px;padding-block:clamp(120px,21vh,230px) clamp(28px,5vh,56px)}
+.home::before{content:"";position:absolute;z-index:-1;left:50%;top:max(400px,66%);width:max(330vw,1900px);aspect-ratio:1;translate:-50% 0;border-radius:50%;background:linear-gradient(#0e1026,var(--bg) 260px);box-shadow:0 -1px 0 1px #dfe3ff,0 -6px 26px 2px #7f8dff,0 -30px 130px 10px #3444ff,0 -90px 260px 0 #2b3bff66}
+h1{font-size:clamp(58px,12.6vw,196px);line-height:.88;letter-spacing:-.065em;margin-left:-.05em}
+.home>p{font-size:clamp(18px,1.75vw,25px);line-height:1.35;letter-spacing:-.015em;max-width:25em;margin-top:clamp(18px,3vh,32px)}
+
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,7vw,120px);align-content:start}
+.about .bio{margin-top:clamp(24px,5vh,48px);font-size:clamp(19px,1.7vw,24px);line-height:1.4;letter-spacing:-.012em;display:grid;gap:18px;max-width:27em}
+.about h3{font-size:18px;letter-spacing:-.01em;color:var(--soft);margin-bottom:12px}
+.about li{font-size:clamp(27px,3vw,42px);line-height:1.1;letter-spacing:-.04em;font-weight:500;padding-block:clamp(9px,1.4vh,14px);border-top:1px solid var(--rule)}
+
+/* Work: a network that runs left to right through time */
+.work{background:radial-gradient(60% 46% at 72% 34%,#1a1f5c99,transparent),radial-gradient(40% 34% at 18% 48%,#2b3bff2e,transparent)}
+.net{overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*max(16px,3.4vw,50vw - 700px + 3.4vw))}
+.net::-webkit-scrollbar{display:none}
+.track{position:relative;min-width:1060px;height:clamp(390px,50vh,480px)}
+#flow{position:absolute;inset:0;width:100%;height:100%}
+.track button{position:absolute;width:15.4%;translate:-50% -30px;padding:66px 4px 12px;border:0;background:none;color:var(--soft);font:inherit;font-size:15px;line-height:1.35;text-align:center;cursor:pointer;border-radius:18px}
+.track button b{display:block;color:var(--ink);font-size:clamp(17px,1.45vw,20px);font-weight:500;letter-spacing:-.025em;line-height:1.2;margin-bottom:4px}
+.track button em{display:block;margin-top:5px;font-style:normal;color:var(--blue)}
+.track button[aria-pressed=true] em{color:var(--coral)}
+.track button:hover b{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.roles{display:grid;margin-top:clamp(12px,2vw,24px);border-radius:26px;background:#12131fd9;box-shadow:inset 0 0 0 1px #2d3050,inset 0 1px 0 #6573ff80,0 30px 90px -40px #2b3bff}
+.role{grid-area:1/1;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:24px clamp(24px,4vw,64px);padding:clamp(22px,2.8vw,40px);scroll-margin-top:96px;transition:opacity .35s}
+.role[inert]{opacity:0;visibility:hidden}
+.role h3{font-size:clamp(28px,2.7vw,40px);line-height:1.08}
+.role .post{margin-top:8px;color:var(--soft)}
+.role ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px clamp(24px,3.5vw,52px);align-content:start}
+.role h4{margin:0 0 5px;font-size:18px;font-weight:600;letter-spacing:-.015em;line-height:1.3}
+.role li p{color:var(--soft);font-size:16px;line-height:1.45;max-width:52ch}
+.role li .m{margin-top:7px;color:var(--coral);font-weight:500}
+
+/* Projects */
+.fields{margin-top:clamp(28px,4vw,56px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,76px) clamp(16px,2.2vw,32px);align-items:stretch}
+.field{display:flex;flex-direction:column;gap:14px}
+.field>h3{font-size:clamp(30px,3.2vw,46px)}
+.field .card{flex:1}
+@media(min-width:701px){.field .card:only-of-type svg{height:auto;margin-block:auto}.field .card:only-of-type h4{margin-top:0}}
+.card{display:flex;flex-direction:column;padding:20px 22px 22px;border-radius:22px;background:var(--c);color:var(--t);scroll-margin-top:84px;overflow:hidden}
+.card svg{display:block;width:100%;height:clamp(84px,14vh,130px);margin-bottom:auto;overflow:visible}
+.card h4{font-weight:500;font-size:clamp(24px,2vw,30px);line-height:1.08;letter-spacing:-.035em;margin:20px 0 8px}
+.card p{line-height:1.42;font-size:16px}
+.card .meta{margin-top:14px;font-size:15px;font-weight:500}
+.card svg *{transition:translate .5s cubic-bezier(.3,0,0,1)}
+.card:hover svg .m{translate:0 -8px}
+
+/* Skills */
+dl{margin-top:clamp(28px,4vw,52px)}
+dl div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:6px 24px;padding-block:clamp(16px,2.6vh,28px);border-top:1px solid var(--rule);align-items:baseline}
+dt{color:var(--soft)}
+dd{font-size:clamp(20px,2vw,29px);line-height:1.2;letter-spacing:-.03em;font-weight:500}
+
+/* Contact */
+.contact h2{margin-bottom:clamp(24px,4vw,48px)}
+.contact a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:clamp(16px,3vh,28px);border-top:2px solid var(--ink);font-size:clamp(36px,6vw,88px);font-weight:500;letter-spacing:-.05em;line-height:1}
+.contact svg{flex:none;width:.6em;height:.6em;transition:translate .3s}
+.contact a:hover svg{translate:8px -8px}
+
+@media(max-width:700px){
+header{padding-block:8px}
+nav{position:fixed;left:50%;translate:-50% 0;bottom:max(12px,env(safe-area-inset-bottom));box-shadow:0 0 0 4px var(--bg)}
+nav a{padding:0 12px;font-size:15px}.me{display:none}
+.contact,.home{padding-bottom:104px}
+.about,dl div{grid-template-columns:minmax(0,1fr)}
+
+.fields{grid-template-columns:minmax(0,1fr)}
+.home::before{top:62%}.track{min-width:1120px;height:390px}
+.role,.role ul{grid-template-columns:minmax(0,1fr)}.role[inert]{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<a class="name" href="#home">Vardhan Mehan</a>
+<nav aria-label="Main"><a href="#about" data-s="about" aria-label="About me">About<span class="me">&nbsp;me</span></a><a href="#work" data-s="work">Work</a><a href="#projects" data-s="projects">Projects</a><a href="#skills" data-s="skills">Skills</a><a href="#contact" data-s="contact">Contact</a></nav>
+</header>
+<main>
+<section class="view home" id="home">
+<h1>Vardhan Mehan</h1>
+<p>Software engineer in New York. I build AI agents and the backend platforms under them, currently for structured finance at Upstart.</p>
+</section>
+
+<section class="view about" id="about">
+<div><h2>About me</h2>
+<div class="bio"><p>I’m a software engineer building AI-powered products and financial workflows, with an M.S. in Quantitative Finance and a B.S. in Mathematics and Computer Science from the University of Maryland.</p>
+<p>At Upstart, I’m on the Risk Capital Engineering team, focused on creating a unified system to automate reporting for extremely complex financial structures. Recently, I’ve been exploring agentic products and evals.</p>
+<p>Previously at Meta, I worked on zero-to-one WhatsApp Business messaging ads and Ads Manager experiences. Earlier at Capital One, I built product-facing platforms and data pipelines.</p>
+<p>Outside of work, I build agentic RAG systems and am exploring a Rust-based prediction markets forecasting agent. Always open to connecting with builders working on applied AI, fintech, and high-leverage product systems.</p></div></div>
+<div class="now"><h3>Into right now</h3>
+<ul><li>AI agents</li><li>Prediction markets</li><li>Options and volatility</li><li>Sports betting math</li><li>Rust</li><li>Lifting</li><li>Chess</li></ul></div></section>
+
+<section class="view work" id="work"><h2>Work and education</h2><div class="net"><div class="track"><canvas id="flow" aria-hidden="true"></canvas></div></div><div class="roles" aria-live="polite"></div></section>
+
+<section class="view projects" id="projects"><h2>What I build for fun</h2><div class="fields"></div></section>
+
+<section class="view skills" id="skills"><h2>Skills</h2>
+<dl>
+<div><dt>AI and agents</dt><dd>Agent design, evals, RAG, MCP servers, LangGraph, LangChain, OpenAI API, AWS Bedrock</dd></div>
+<div><dt>Quant and modeling</dt><dd>Backtesting, factor models, volatility forecasting, options pricing, probabilistic modeling, Pandas, NumPy</dd></div>
+<div><dt>Backend and infrastructure</dt><dd>Distributed systems, API gateways (Nginx, Spring Cloud Gateway), Spring Boot, FastAPI, GraphQL, AWS (Lambda, Fargate, S3, DynamoDB, CDK), Docker, CI/CD, observability</dd></div>
+<div><dt>Data</dt><dd>PostgreSQL and pgvector, Elasticsearch, Airflow, Dask, DuckDB</dd></div>
+<div><dt>Languages</dt><dd>Python, Java, TypeScript, Go, SQL, Swift, Hack, Lua, Ruby, Rust (learning)</dd></div>
+<div><dt>Frontend and mobile</dt><dd>React, SwiftUI</dd></div>
+</dl></section>
+
+<section class="view contact" id="contact"><h2>Say hello</h2>
+<div><a href="https://www.linkedin.com/in/vardhanmehan">LinkedIn<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17L17 3M5 3h12v12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a><a href="https://github.com/vardhanmehan">GitHub<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17L17 3M5 3h12v12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a></div></section>
+</main>
+
+<script>
+{
+// Education and work, oldest first. k is the line under the node; d holds [title, what I did, result if there is one].
+const W=[
+{id:'maryland',n:'University of Maryland',s:'Maryland',post:'College Park',when:'2016 to 2021',k:'B.S. and M.S.',d:[
+['B.S. in Mathematics and Computer Science','May 2020'],['M.S. in Quantitative Finance','May 2021']]},
+{id:'amazon',n:'Amazon',s:'Amazon intern',post:'Software Engineer Intern, Seattle',when:'Jun to Aug 2019',k:'10M+ utterances a day',d:[
+['Relevance scoring','Developed a scalable pipeline that scores utterances for relevance.','More than 10 million utterances a day'],
+['Tuning for volume','Optimized it with DynamoDB, S3, Elasticsearch and in-memory caching.']]},
+{id:'capital-one-intern',n:'Capital One',s:'Capital One intern',post:'Software Engineer Intern',when:'Jun to Aug 2020',k:'Search in under 1 second',d:[
+['Search services','Built high-throughput AWS Lambda services that load data into Elasticsearch and query it.','Search and filter latency under 1 second']]},
+{id:'capital-one',n:'Capital One',s:'Capital One',post:'Software Engineer, New York',when:'Aug 2021 to Jul 2024',k:'Billions of requests a day',d:[
+['Edge gateway migration','Moved the web and mobile gateways from Netflix Zuul to Spring Cloud Gateway on AWS Fargate, ending EC2 upkeep.','Billions of requests a day, 50+ vulnerabilities fixed'],
+['Nginx and Lua gateway','Built a cloud-native gateway MVP that made it simpler for internal teams to onboard their APIs.','About 90% less code than the legacy gateway'],
+['Self-service allowlisting','Architected a Spring Boot, TypeScript and React platform where developers manage microservice access themselves.','Used by thousands of internal developers'],
+['21-day activation reminder','Owned a daily distributed pipeline on Airflow and Dask, with validation, monitoring and retries.','1% lift in debit card activation, about 40,000 data points a day']]},
+{id:'meta',n:'Meta',s:'Meta',post:'Software Engineer, New York',when:'Aug 2024 to Dec 2025',k:'About $3M in losses prevented',d:[
+['WhatsApp marketing messages','Led backend API development and data modeling for a zero-to-one WhatsApp Business ads product, built for global scale.'],
+['Product identity framework','Designed how products are matched across millions of ad objects, keeping results accurate and debuggable.','80% fewer product-matching queries per second'],
+['Ads Manager beta','Partnered with product and UX on targeting and placement education for the Marketing Messages launch.','$100K in added revenue in Q2 2025'],
+['Reliability','Resolved multiple production incidents through root-cause analysis and service hardening.','About $3M in projected losses prevented'],
+['Capacity','Led efficiency work across the messaging platform, freeing capacity for AI workloads.','More than $250K a year saved'],
+['Regression tooling','Built full-stack tools for regression analysis and experiment validation.','Zero Ads Manager incidents from the systems I owned']]},
+{id:'upstart',n:'Upstart',s:'Upstart',post:'Software Engineer, New York',when:'Mar 2026 to present',k:'2 weeks to under 5 minutes',d:[
+['Contract-reading agent','Architected and deployed an AI agent that turns complex structured finance contracts into a standardized data model.','Deal onboarding cut from 2 weeks to under 5 minutes'],
+['Agent evaluations','Created the evaluations that measure the agent and steer how its workflow behaves.'],
+['Risk Capital Deal platform','Core engineer on the platform that replaced legacy spreadsheet models with automated validation and granular portfolio analytics.'],
+['Scenario analysis','Integrated credit performance forecasting into the product, with stress testing and real-time simulation.']]}];
+
+// Projects by field: [name, project ids]
+const FIELDS=[['Agents',['budget','contracts']],['Agents for finance',['forecasts']],['Finance',['signals','odds']],['Health',['lifts']]];
+
+const P=[
+{id:'budget',n:'Federal budget chatbot',s:'Built in early 2026',
+ d:'Ask a question about federal budget and contracting documents and an agent works through several steps to answer it, choosing between 7 tools for search, charting and financial analysis, and streaming the reply as it goes.',x:['Python','LangGraph','pgvector','AWS CDK']},
+{id:'contracts',n:'Contract totals for Claude',s:'In progress',
+ d:'A small remote server that will let Claude give exact totals for federal contracts instead of estimates. Hosting and login are running, and the contract data comes next.',x:['Python','FastMCP','DuckDB','AWS Lambda']},
+{id:'signals',n:'Equity research workbench',s:'Ongoing',
+ d:'Where I test my ideas about stocks and volatility. It labels what held up on data the model hadn’t seen and what’s still a guess.',x:['Python','FastAPI','React','Vite']},
+{id:'forecasts',n:'Prediction market agent',s:'In progress',
+ d:'An AI agent that forecasts prediction markets. It’s also how I’m learning Rust.',x:['Rust','Agents','Forecasts']},
+{id:'odds',n:'NFL odds engine',s:'Built around the 2025 season',
+ d:'Collects odds from several sportsbooks, strips out the bookmaker’s margin to estimate fair probabilities, and shows where the prices disagree.',x:['Python','Modeling','REST API']},
+{id:'lifts',n:'LiftLog for iPhone',s:'Version 1.1, for my own use',
+ d:'The strength-training log I wanted: multi-week programs, supersets, one-rep maxes and full history. Everything stays on the phone.',x:['Swift','SwiftUI','SwiftData']}];
+
+// Card colours [ground, text] and a small drawing for each project, in the same order as P
+const r=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const wave=(f,n=60)=>'M'+Array.from({length:n+1},(_,i)=>`${(i*300/n).toFixed(1)} ${f(i/n).toFixed(1)}`).join('L');
+const bell=(x,m,s)=>Math.exp(-((x-m)**2)/(2*s*s));
+const ART=[
+['#2b3bff','#fff',r(5,i=>`<rect x="0" y="${8+i*20}" width="${[130,96,130,70,112][i]}" height="9" rx="4.5" fill="#fff" opacity="${i==2?1:.4}"/>`)+`<path d="M142 52.500H188" stroke="#fff" stroke-width="3"/><g class="m"><rect x="188" y="22" width="112" height="62" rx="18" fill="#fff"/><path d="M206 45h76M206 61h46" stroke="#2b3bff" stroke-width="7" stroke-linecap="round"/></g>`],
+['#c9ceff','#0f0f10',r(9,i=>{const h=[22,34,30,48,56,50,72,84,100][i];return `<rect class="${i==8?'m':''}" x="${i*34}" y="${104-h}" width="26" height="${h}" rx="5" fill="#0f0f10" opacity="${i==8?1:.28}"/>`})],
+['#ff5a3c','#0f0f10',r(5,i=>`<path class="${i==4?'m':''}" d="${wave(x=>58+(2-i)*22*x+5*Math.sin(x*17+i*2)*(.3+x)+3*Math.sin(x*41+i))}" fill="none" stroke="${i==4?'#fff':'#0f0f10'}" stroke-width="${i==4?6:3}" opacity="${i==4?1:.35}"/>`)],
+['linear-gradient(115deg,#2b3bff 30%,#d8391b)','#fff',`<path d="${wave(x=>60-Math.max(0,x-.45)*88)}L${wave(x=>60+Math.max(0,.55-x)*88).slice(1).split('L').map((p,i)=>`${300-i*5} ${p.split(' ')[1]}`).join('L')}Z" fill="#fff" opacity=".28"/><path d="${wave(x=>60-Math.max(0,x-.45)*38)}L${wave(x=>60+Math.max(0,.55-x)*38).slice(1).split('L').map((p,i)=>`${300-i*5} ${p.split(' ')[1]}`).join('L')}Z" fill="#fff" opacity=".5"/><path d="M0 60${r(27,i=>`L${(i+1)*5} ${(60+9*Math.sin(i*1.3)*Math.sin(i*.6+1)*(1-i/27)).toFixed(1)}`)}" fill="none" stroke="#fff" stroke-width="4"/><circle class="m" cx="135" cy="60" r="8" fill="#ff5a3c"/>`],
+['#ffd3bf','#0f0f10',`<path d="${wave(x=>104-92*bell(x,.4,.13))}Z" fill="#2b3bff" opacity=".9"/><path class="m" d="${wave(x=>104-92*bell(x,.58,.13))}Z" fill="#ff5a3c" style="mix-blend-mode:multiply"/>`],
+['#e6e6e2','#0f0f10',`<path d="M0 54H300" stroke="#0f0f10" stroke-width="7" stroke-linecap="round"/>`+[[44,100,'#0f0f10'],[64,84,'#ff5a3c'],[84,56,'#0f0f10'],[242,100,'#0f0f10'],[222,84,'#ff5a3c'],[202,56,'#0f0f10']].map(([x,h,c])=>`<rect class="m" x="${x}" y="${54-h/2}" width="15" height="${h}" rx="5" fill="${c}"/>`).join('')]];
+
+const $=q=>document.querySelector(q),$$=q=>document.querySelectorAll(q);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+const card=id=>{const i=P.findIndex(p=>p.id===id),p=P[i];return `<article class="card" id="${p.id}" style="--c:${ART[i][0]};--t:${ART[i][1]}"><svg viewBox="0 0 300 108" preserveAspectRatio="xMinYMid meet" aria-hidden="true">${ART[i][2]}</svg><h4>${p.n}</h4><p>${p.d}</p><p class="meta">${p.x.join(', ')}. ${p.s}.</p></article>`};
+$('.fields').innerHTML=FIELDS.map(([n,ids])=>`<div class="field"><h3>${n}</h3>${ids.map(card).join('')}</div>`).join('');
+
+const onScreen=(el,f)=>new IntersectionObserver(e=>f(e[e.length-1].isIntersecting)).observe(el);
+
+/* Career network. Nodes climb from left to right; signals run the same way, forward in time. */
+{
+ const track=$('.track'),net=$('.net'),cv=$('#flow'),g=cv.getContext('2d'),S=W.length-1,RING=6;
+ const AT=W.map((_,i)=>[(i+.5)/W.length,[.61,.49,.53,.36,.3,.17][i]]);
+ let sel=S,w=0,h=0,on=false,id=0;
+ track.insertAdjacentHTML('beforeend',W.map((x,i)=>`<button type="button" style="left:${AT[i][0]*100}%;top:${AT[i][1]*100}%" aria-pressed="false"><b>${x.s}</b>${x.when}<em>${x.k}</em></button>`).join(''));
+ $('.roles').innerHTML=W.map(x=>`<article class="role" id="${x.id}"><div><h3>${x.n}</h3><p class="post">${x.post}</p><p class="post">${x.when}</p></div><ul>${x.d.map(([t,d,m])=>`<li><h4>${t}</h4><p>${d}</p>${m?`<p class="m">${m}</p>`:''}</li>`).join('')}</ul></article>`).join('');
+ const btn=[...track.querySelectorAll('button')],art=[...$$('.role')];
+ const pick=(i,slow)=>{sel=i;btn.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));art.forEach((a,k)=>a.inert=k!==i);
+  net.scrollTo({left:AT[i][0]*track.clientWidth-net.clientWidth/2,behavior:slow&&!calm?'smooth':'auto'});if(!id)paint(0)};
+ btn.forEach((b,i)=>{b.onclick=()=>pick(i,1);b.onkeydown=e=>{const k=i+({ArrowRight:1,ArrowLeft:-1}[e.key]||0);if(k!==i&&btn[k]){e.preventDefault();btn[k].focus({preventScroll:true});pick(k,1)}}});
+ let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+ const DUST=Array.from({length:90},()=>[rnd(),rnd(),rnd()]);
+ const mix=(a,b,k)=>a.map((v,i)=>Math.round(v+(b[i]-v)*k)),BLUE=[104,120,255],CORAL=[255,106,77],WHITE=[255,255,255];
+ const halo=(x,y,r,c,a)=>{const q=g.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,`rgba(${c},${a})`);q.addColorStop(1,`rgba(${c},0)`);g.fillStyle=q;g.fillRect(x-r,y-r,2*r,2*r)};
+ const ball=(x,y,r,f)=>{const c=mix(BLUE,CORAL,f),q=g.createRadialGradient(x-r*.35,y-r*.45,r*.05,x,y,r);
+  q.addColorStop(0,`rgb(${mix(c,WHITE,.85)})`);q.addColorStop(.45,`rgb(${c})`);q.addColorStop(1,`rgb(${mix(c,[8,8,40],.55)})`);g.fillStyle=q;g.beginPath();g.arc(x,y,r,0,7);g.fill()};
+ // A curve from a to b, with a signal on it when 0<p<1.4
+ const curve=(ax,ay,bx,by,al,p)=>{
+  const k=(bx-ax)*.5,pt=u=>{const v=1-u;return[v*v*v*ax+3*v*v*u*(ax+k)+3*v*u*u*(bx-k)+u*u*u*bx,v*v*v*ay+3*v*v*u*ay+3*v*u*u*by+u*u*u*by]};
+  g.strokeStyle=`rgba(128,142,255,${al})`;g.lineWidth=1.2;g.beginPath();g.moveTo(ax,ay);g.bezierCurveTo(ax+k,ay,bx-k,by,bx,by);g.stroke();
+  const a=Math.max(0,p-.4),b=Math.min(1,p);
+  if(b>a&&p>0){for(let i=0;i<7;i++){const s=pt(a+(b-a)*i/7),e=pt(a+(b-a)*(i+1)/7);g.strokeStyle=`rgba(255,${130+i*12},${100+i*14},${(i+1)/7})`;g.lineWidth=2.2;g.beginPath();g.moveTo(...s);g.lineTo(...e);g.stroke()}}};
+ const size=()=>{const d=Math.min(devicePixelRatio||1,2);w=track.clientWidth;h=track.clientHeight;cv.width=w*d;cv.height=h*d;g.setTransform(d,0,0,d,0,0);if(!id)paint(0)};
+ const paint=now=>{
+  if(!w)return;
+  const t=calm?2:now/1000,F=calm?-9:(t*1.15)%(2*S+4)-1.2,hit=k=>Math.exp(-(((F-k)*2.2)**2)),R=h*.135;
+  const N=AT.map(([x,y],i)=>[x*w,y*h+(calm?0:4*Math.sin(t*.8+i*1.7))]);
+  g.clearRect(0,0,w,h);g.globalCompositeOperation='lighter';
+  for(const [a,b,c] of DUST){const x=((a+t*.006*(1+c*2))%1)*w;g.fillStyle=`rgba(170,180,255,${.12+.4*c*c})`;g.fillRect(x,b*h,1+c*1.4,1+c*1.4)}
+  const back=[],front=[];
+  // lines arriving from the left edge, and open ones leaving to the right
+  for(let k=0;k<RING;k++){const a=k/RING*6.283+t*.3;curve(-30,N[0][1]+R*1.5*Math.cos(a),N[0][0],N[0][1],.16,F+1);curve(N[S][0],N[S][1],w+30,N[S][1]-10+R*1.5*Math.cos(a),.2,F-2*S)}
+  for(let i=0;i<S;i++){const [ax,ay]=N[i],[bx,by]=N[i+1],mx=(ax+bx)/2,my=(ay+by)/2;
+   for(let k=0;k<RING;k++){const a=k/RING*6.283+t*.35+i,z=Math.sin(a),x=mx+R*.34*z,y=my+R*Math.cos(a);
+    curve(ax,ay,x,y,.24+.16*z,F-2*i);curve(x,y,bx,by,.24+.16*z,F-2*i-1);(z<0?back:front).push([x,y,z,hit(2*i+1)])}}
+  for(const [x,y,z,f] of [...back,...front]){halo(x,y,16+6*z+16*f,mix(BLUE,CORAL,f),.28+.12*z+.3*f)}
+  N.forEach(([x,y],i)=>{const f=Math.max(hit(2*i),i===sel?1:0);halo(x,y,i===sel?92:58+26*f,mix(BLUE,CORAL,f),i===sel?.62:.42+.2*f)});
+  g.globalCompositeOperation='source-over';
+  for(const [x,y,z,f] of [...back,...front])ball(x,y,4.6*(1+.34*z),f);
+  N.forEach(([x,y],i)=>{const me=i===sel;ball(x,y,me?21:15,Math.max(hit(2*i),me?1:0));
+   if(me){g.strokeStyle='rgba(255,150,125,.75)';g.lineWidth=1.4;for(let q=0;q<3;q++){const a=t*.7+q*2.094;g.beginPath();g.arc(x,y,31,a,a+1.45);g.stroke()}}});
+  id=on&&!calm?requestAnimationFrame(paint):0};
+ new ResizeObserver(size).observe(track);size();
+ const at=W.findIndex(x=>'#'+x.id===location.hash);pick(at<0?S:at);
+ addEventListener('hashchange',()=>{const i=W.findIndex(x=>'#'+x.id===location.hash);if(i>=0)pick(i,1)});
+ onScreen(track,v=>{on=v;cancelAnimationFrame(id);id=0;if(v)paint(performance.now())});
+}
+
+/* Menu follows the section in view */
+const spy=()=>{
+ const y=innerHeight*.4,end=innerHeight+scrollY>=document.documentElement.scrollHeight-4;
+ let at='home';$$('.view').forEach(v=>{if(v.getBoundingClientRect().top<y)at=v.id});if(end)at='contact';
+ $$('nav a').forEach(a=>a.dataset.s===at?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+ document.body.classList.toggle('at-home',$('#home').getBoundingClientRect().bottom>innerHeight*.55)};
+addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);spy();
+if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+</script>
+</body>
+</html>
